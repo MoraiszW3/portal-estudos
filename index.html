@@ -1,0 +1,68 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portal de Estudos</title>
+<link rel="stylesheet" href="assets/app.css?v=18">
+</head>
+<body>
+<header id="topo">
+  <button id="btnMenu" title="Disciplinas">&#9776;</button>
+  <div class="marca">Portal de Estudos</div>
+  <input id="busca" type="search" placeholder="Buscar aula, assunto, disciplina...">
+  <div id="status" class="status" title="status da sessão do portal"></div>
+</header>
+
+<aside id="lateral">
+  <div class="lateral-titulo">Disciplinas</div>
+  <nav id="disciplinas"><div class="meta" style="padding:10px">carregando...</div></nav>
+</aside>
+
+<main id="palco">
+  <section id="lista">
+    <div id="vazio" class="vazio">
+      <h2>Escolha uma disciplina</h2>
+      <p>Todo o conteúdo da conta, organizado por disciplina, tópico e aula.
+         Vídeo toca direto do servidor do curso; PDF abre em nova aba.</p>
+    </div>
+    <div id="cabecalho" hidden>
+      <h1 id="discNome"></h1>
+      <p id="discMeta" class="meta"></p>
+    </div>
+    <div id="itens"></div>
+  </section>
+  <section id="visor">
+    <div id="playerWrap" hidden>
+      <video id="video" controls playsinline preload="metadata"></video>
+      <div class="barra">
+        <div>
+          <h2 id="aulaTitulo"></h2>
+          <div id="aulaMeta" class="meta"></div>
+        </div>
+        <div class="acoes">
+          <select id="qualidade" class="botao" title="Qualidade"><option value="-1">Auto</option></select>
+          <button id="btnFechar" class="botao">Lista</button>
+          <button id="btnAnterior" class="botao">&#8592;</button>
+          <button id="btnProximo" class="botao">&#8594;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1.6.12/dist/hls.min.js"></script>
+<script src="config.js"></script>
+<script src="assets/app.js?v=17"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
